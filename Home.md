@@ -1,1 +1,1 @@
-Welcome to the veebileht-sissejuh wiki!
+Dr. Annika Kase füsioteraapiateenuste koduleht.
